@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+ParkSense_AI_Submission.zip
+temp_extract/
+.env
