@@ -136,20 +136,19 @@ d:\ArkQube Projects\temop\theme1  jan to may police violation_anonymized791b166.
 
 ```
 parksense/
-├── app.py              # Main Streamlit dashboard (1100+ lines)
-├── utils.py            # Analytics engine (470+ lines)
+├── app.py              # Main Streamlit dashboard
+├── utils.py            # Analytics engine
 ├── requirements.txt    # Python dependencies
 ├── README.md           # This file
-├── APPROACH.md         # Detailed technical approach
 └── .streamlit/
-    └── config.toml     # Dark theme configuration
+    └── config.toml     # Theme configuration
 ```
 
 ---
 
 ## 👥 Team
 
-*[Your Team Name]*
+Team ArkQube
 
 ---
 
